@@ -1,1 +1,1 @@
-Welcome to the The-Basics wiki!
+Welcome, more to come soon.
