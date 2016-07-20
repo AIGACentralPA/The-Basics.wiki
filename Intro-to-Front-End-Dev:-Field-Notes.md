@@ -50,7 +50,6 @@
 - LESS: [http://lesscss.org/][6]
 - SASS: [http://sass-lang.com/][7]
 
-
 [5]: https://developer.mozilla.org/en-US/docs/Web/CSS/Reference "MDN CSS Overview"
 [6]: http://lesscss.org/ "Less CSS"
 [7]: http://sass-lang.com/ "Sass / SCSS"
@@ -70,40 +69,56 @@
 
 ## Templates and Code Examples
 
-- HTML5 Up: https://html5up.net/
-- HTML5 Boilerplate: https://html5boilerplate.com/ 
+- HTML5 Up: [https://html5up.net/][17]
+- HTML5 Boilerplate: [https://html5boilerplate.com/][18]
+
+[17]: https://html5up.net/ "HTML5 Templates"
+[18]: https://html5boilerplate.com/ "HTML5 Boilerplate Template"
 
 ---
 
 ## Web Typography
 ##### Font Libraries and Web Characters...
 
-- Google Fonts: https://www.google.com/fonts
-- Adobe Typekit: http://typekit.com
-- HTML Escape Codes: http://htmlandcssbook.com/extras/html-escape-codes/
+- Google Fonts: [https://www.google.com/fonts][19]
+- Adobe Typekit: [http://typekit.com][20]
+- HTML Escape Codes: [http://htmlandcssbook.com/extras/html-escape-codes/][21]
+
+[19]: https://www.google.com/fonts "Google Fonts"
+[20]: http://typekit.com "Adobe Typekit"
+[21]: http://htmlandcssbook.com/extras/html-escape-codes/ "HTML Escape Codes"
+
 
 ##### Icon Fonts...
-- Font Awesome: http://fontawesome.io/
+- Font Awesome: [http://fontawesome.io/][22]
+
+[22]: http://fontawesome.io/ "Font Awesome"
 
 ##### Icon Fonts + Icon Font Creators...
-- Icomoon: https://icomoon.io/
-- Fontello: http://fontello.com/
+- Icomoon: [https://icomoon.io/][23]
+- Fontello: [http://fontello.com/][24]
 
+[23]: https://icomoon.io/ "IcoMoon Font Creator"
+[24]: http://fontello.com/ "Fontello Web Fonts"
 ---
 
 ## Web Iconography
 
 ##### Open Source...
-- Google Material Icons: https://design.google.com/icons/
-- The Noun Project: http://thenounproject.com/
+- Google Material Icons: [https://design.google.com/icons/][25]
+- The Noun Project:[http://thenounproject.com/][26]
 
+[25]: https://icomoon.io/ "IcoMoon Font Creator"
+[26]: http://fontello.com/ "Fontello Web Fonts"
 ---
 
 ## Frameworks
 ##### Open Source...
-- Bootstrap
-- Foundations
+- Bootstrap: [http://getbootstrap.com/][27]
+- Foundations: [http://foundation.zurb.com/][28]
 
+[27]: http://getbootstrap.com/ "Twitter Bootstrap Framework"
+[28]: http://foundation.zurb.com/ "Zurb Foundations Framework"
 ---
 
 ## Sandboxes
