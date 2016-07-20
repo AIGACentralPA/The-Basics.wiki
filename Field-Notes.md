@@ -1,0 +1,120 @@
+# Resources
+## General
+
+##### Documentation and Code Examples...
+
+- W3 Schools: [http://www.w3schools.com/][1]
+- MDN: [https://developer.mozilla.org/en-US/][2]
+- HTML5: [http://www.tutorialspoint.com/html5/html5_new_tags.htm][3]
+
+[1]: http://www.w3schools.com/ "W3 Schools"
+[2]: https://developer.mozilla.org/en-US/  "Mozilla Developer Network"
+[3]: http://www.tutorialspoint.com/html5/html5_new_tags.htm "HTML5 Guide"
+
+
+##### Community / Q&A Forum...
+
+- Stack Overflow: [http://stackoverflow.com/][4]
+
+[4]: http://stackoverflow.com/ "Stack Overflow"
+
+---
+
+## Text Editors
+##### Recommended…
+- Atom: [https://atom.io/][8]
+- Sublime Text Edit: [https://www.sublimetext.com/][9]
+- Notepad ++: [https://notepad-plus-plus.org/download/v6.9.2.html][10]
+
+[8]: https://developer.mozilla.org/en-US/docs/Web/CSS/Reference "MDN CSS Overview"
+[9]: https://www.sublimetext.com/ "Less CSS"
+[10]: https://notepad-plus-plus.org/download/v6.9.2.html "Sass / SCSS"
+
+
+
+##### Not for the faint of heart...
+- VIM: [http://www.vim.org/download.php][11]
+- EMACS: [https://www.gnu.org/software/emacs/][12]
+
+[11]: http://www.vim.org/download.php "MDN CSS Overview"
+[12]: https://www.gnu.org/software/emacs/ "Less CSS"
+
+---
+
+## CSS + Preprocessors
+##### Documentation...
+- CSS Properties + Attributes: [https://developer.mozilla.org/en-US/docs/Web/CSS/Reference][5]
+- CSS Tricks: [https://css-tricks.com/][16]
+
+##### Preprocessors...
+- LESS: [http://lesscss.org/][6]
+- SASS: [http://sass-lang.com/][7]
+
+
+[5]: https://developer.mozilla.org/en-US/docs/Web/CSS/Reference "MDN CSS Overview"
+[6]: http://lesscss.org/ "Less CSS"
+[7]: http://sass-lang.com/ "Sass / SCSS"
+[16]: https://css-tricks.com/ "CSS Tricks"
+
+
+##### Generators...
+- CSS3: [http://css3generator.com/][13]
+- Animations: [http://bouncejs.com/][14]
+- Gradients: [http://www.colorzilla.com/gradient-editor/][15]
+
+[13]: http://css3generator.com/ "CSS3 Generator"
+[14]: http://bouncejs.com/ "Bounce JS Animations"
+[15]: http://www.colorzilla.com/gradient-editor/ "CSS3 Gradients"
+
+---
+
+## Templates and Code Examples
+
+- HTML5 Up: https://html5up.net/
+- HTML5 Boilerplate: https://html5boilerplate.com/ 
+
+---
+
+## Web Typography
+##### Font Libraries and Web Characters...
+
+- Google Fonts: https://www.google.com/fonts
+- Adobe Typekit: http://typekit.com
+- HTML Escape Codes: http://htmlandcssbook.com/extras/html-escape-codes/
+
+##### Icon Fonts...
+- Font Awesome: http://fontawesome.io/
+
+##### Icon Fonts + Icon Font Creators...
+- Icomoon: https://icomoon.io/
+- Fontello: http://fontello.com/
+
+---
+
+## Web Iconography
+
+##### Open Source...
+- Google Material Icons: https://design.google.com/icons/
+- The Noun Project: http://thenounproject.com/
+
+---
+
+## Frameworks
+##### Open Source...
+- Bootstrap
+- Foundations
+
+---
+
+## Sandboxes
+- JS Fiddle:
+- Codepen:
+
+---
+
+## Learning Courses
+- Codecademy:
+- Treehouse:
+- Pluralsight:
+- MIT / Stanford:
+- Lynda:
