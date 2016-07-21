@@ -100,6 +100,7 @@
 
 [23]: https://icomoon.io/ "IcoMoon Font Creator"
 [24]: http://fontello.com/ "Fontello Web Fonts"
+
 ---
 
 ## Web Iconography
@@ -110,6 +111,7 @@
 
 [25]: https://icomoon.io/ "IcoMoon Font Creator"
 [26]: http://fontello.com/ "Fontello Web Fonts"
+
 ---
 
 ## Frameworks
@@ -119,17 +121,32 @@
 
 [27]: http://getbootstrap.com/ "Twitter Bootstrap Framework"
 [28]: http://foundation.zurb.com/ "Zurb Foundations Framework"
+
 ---
 
 ## Sandboxes
-- JS Fiddle:
-- Codepen:
+- JS Fiddle: [https://jsfiddle.net/][29]
+- Codepen: [http://codepen.io/][30]
+
+[29]: https://jsfiddle.net/ "JS Fiddle PLayground"
+[30]: http://codepen.io/ "Codepen Playground"
 
 ---
 
 ## Learning Courses
-- Codecademy:
-- Treehouse:
-- Pluralsight:
-- MIT / Stanford:
-- Lynda:
+##### Free...
+- Codecademy: [https://www.codecademy.com/][31]
+- Kahn Academy: [https://www.khanacademy.org/computing/computer-programming][32]
+- HTML5 Rocks!: [http://www.html5rocks.com/en/][33]
+
+##### Paid...
+- Lynda:[https://www.lynda.com][34]
+- Treehouse: [https://teamtreehouse.com/][35]
+- Pluralsight: [https://www.pluralsight.com/][36]
+
+[31]: https://www.codecademy.com/ "Codecademy"
+[32]: https://www.khanacademy.org/computing/computer-programming "Kahn Academy"
+[33]: http://www.html5rocks.com/en/ "HTML5 Rocks!"
+[34]: https://www.lynda.com "Lynda"
+[35]: https://teamtreehouse.com/ "Treehouse"
+[36]: https://www.pluralsight.com/ "Plural Sight"
