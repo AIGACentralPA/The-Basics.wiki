@@ -107,7 +107,7 @@
 
 ##### Open Source...
 - Google Material Icons: [https://design.google.com/icons/][25]
-- The Noun Project:[http://thenounproject.com/][26]
+- The Noun Project: [http://thenounproject.com/][26]
 
 [25]: https://icomoon.io/ "IcoMoon Font Creator"
 [26]: http://fontello.com/ "Fontello Web Fonts"
@@ -140,7 +140,7 @@
 - HTML5 Rocks!: [http://www.html5rocks.com/en/][33]
 
 ##### Paid...
-- Lynda:[https://www.lynda.com][34]
+- Lynda: [https://www.lynda.com][34]
 - Treehouse: [https://teamtreehouse.com/][35]
 - Pluralsight: [https://www.pluralsight.com/][36]
 
