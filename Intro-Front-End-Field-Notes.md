@@ -30,7 +30,7 @@
 [8]: https://atom.io/ "Atom Text Editor"
 [9]: https://www.sublimetext.com/ "Sublime Text Editor"
 [10]: https://notepad-plus-plus.org/download/v6.9.2.html "Notepad ++"
-[37]: https://notepad-plus-plus.org/download/v6.9.2.html "TextWrangler"
+[37]: http://www.barebones.com/products/textwrangler/download.html "TextWrangler"
 
 
 
