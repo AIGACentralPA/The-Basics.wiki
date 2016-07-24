@@ -111,8 +111,8 @@
 - Google Material Icons: [https://design.google.com/icons/][25]
 - The Noun Project:[http://thenounproject.com/][26]
 
-[25]: https://icomoon.io/ "IcoMoon Font Creator"
-[26]: http://fontello.com/ "Fontello Web Fonts"
+[25]: https://design.google.com/icons/ "Google Material Design Icons"
+[26]: http://thenounproject.com/ "The Noun Project"
 
 ---
 
