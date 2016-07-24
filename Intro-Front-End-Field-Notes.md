@@ -25,10 +25,12 @@
 - Atom: [https://atom.io/][8]
 - Sublime Text Edit: [https://www.sublimetext.com/][9]
 - Notepad ++: [https://notepad-plus-plus.org/download/v6.9.2.html][10]
+- TextWrangler: [http://www.barebones.com/products/textwrangler/download.html][37]
 
-[8]: https://developer.mozilla.org/en-US/docs/Web/CSS/Reference "MDN CSS Overview"
-[9]: https://www.sublimetext.com/ "Less CSS"
-[10]: https://notepad-plus-plus.org/download/v6.9.2.html "Sass / SCSS"
+[8]: https://atom.io/ "Atom Text Editor"
+[9]: https://www.sublimetext.com/ "Sublime Text Editor"
+[10]: https://notepad-plus-plus.org/download/v6.9.2.html "Notepad ++"
+[37]: https://notepad-plus-plus.org/download/v6.9.2.html "TextWrangler"
 
 
 
@@ -36,8 +38,8 @@
 - VIM: [http://www.vim.org/download.php][11]
 - EMACS: [https://www.gnu.org/software/emacs/][12]
 
-[11]: http://www.vim.org/download.php "MDN CSS Overview"
-[12]: https://www.gnu.org/software/emacs/ "Less CSS"
+[11]: http://www.vim.org/download.php "VIM Command Line"
+[12]: https://www.gnu.org/software/emacs/ "EMACS"
 
 ---
 
@@ -107,7 +109,7 @@
 
 ##### Open Source...
 - Google Material Icons: [https://design.google.com/icons/][25]
-- The Noun Project: [http://thenounproject.com/][26]
+- The Noun Project:[http://thenounproject.com/][26]
 
 [25]: https://icomoon.io/ "IcoMoon Font Creator"
 [26]: http://fontello.com/ "Fontello Web Fonts"
@@ -140,7 +142,7 @@
 - HTML5 Rocks!: [http://www.html5rocks.com/en/][33]
 
 ##### Paid...
-- Lynda: [https://www.lynda.com][34]
+- Lynda:[https://www.lynda.com][34]
 - Treehouse: [https://teamtreehouse.com/][35]
 - Pluralsight: [https://www.pluralsight.com/][36]
 
