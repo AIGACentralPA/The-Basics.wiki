@@ -103,6 +103,19 @@
 [23]: https://icomoon.io/ "IcoMoon Font Creator"
 [24]: http://fontello.com/ "Fontello Web Fonts"
 
+
+##### Body Copy + Lorem Ipsum Generators
+- Lorem Ipsum: [http://www.lipsum.com/][38]
+- Just Lorem Ipsum: [http://justloremipsum.com/][39] 
+- Cat Ipsum: [http://www.catipsum.com/][40]
+- Samuel L. Ipsum (NSFW): [http://slipsum.com/][41] 
+
+[38]: http://www.lipsum.com/ "Lorem Ipsum Generator"
+[39]: http://justloremipsum.com/ "JustLoremIpsum"
+[40]: http://www.catipsum.com/ "Cat Ipsum"
+[41]: http://slipsum.com/ "Samuel L. Lipsum"
+
+
 ---
 
 ## Web Iconography
