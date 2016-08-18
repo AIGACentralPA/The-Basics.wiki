@@ -153,6 +153,7 @@
 - Codecademy: [https://www.codecademy.com/][31]
 - Kahn Academy: [https://www.khanacademy.org/computing/computer-programming][32]
 - HTML5 Rocks!: [http://www.html5rocks.com/en/][33]
+- Egghead: [https://egghead.io/][45]
 
 ##### Paid...
 - Lynda:[https://www.lynda.com][34]
@@ -165,6 +166,7 @@
 [34]: https://www.lynda.com "Lynda"
 [35]: https://teamtreehouse.com/ "Treehouse"
 [36]: https://www.pluralsight.com/ "Plural Sight"
+[45]: https://egghead.io/ "Egghead"
 
 ---
 
