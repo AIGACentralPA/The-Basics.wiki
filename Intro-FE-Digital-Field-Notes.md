@@ -165,3 +165,17 @@
 [34]: https://www.lynda.com "Lynda"
 [35]: https://teamtreehouse.com/ "Treehouse"
 [36]: https://www.pluralsight.com/ "Plural Sight"
+
+---
+
+## Further Reading
+##### Online Reading...
+- Medium: My Journey to Becoming a Web Developer: [https://medium.com/@sgarcia.dev/my-journey-to-becoming-a-web-developer-from-scratch-without-a-cs-degree-2-years-later-and-what-i-4a7fd2ff5503#.9gioki8s7][42]
+
+##### Books / eBooks
+- Smashing Mag: Inclusive Design Patterns [https://www.smashingmagazine.com/2016/06/inclusive-design-patterns/][43]
+- Lea Verou: CSS Secrets [http://shop.oreilly.com/product/0636920031123.do][44]
+
+[42]: https://medium.com/@sgarcia.dev/my-journey-to-becoming-a-web-developer-from-scratch-without-a-cs-degree-2-years-later-and-what-i-4a7fd2ff5503#.9gioki8s7 "Medium Blog Web Dev Journey"
+[43]: https://www.smashingmagazine.com/2016/06/inclusive-design-patterns/ "Smashing - Accessibility Design"
+[44]: http://shop.oreilly.com/product/0636920031123.do "CSS Secrets"
