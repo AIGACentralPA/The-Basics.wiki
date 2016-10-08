@@ -1,4 +1,6 @@
 # Resources
+## [Field Notes »](https://aigacentralpa.github.io/The-Basics/)
+
 ## General
 
 ##### Documentation and Code Examples...
